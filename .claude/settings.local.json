@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install)",
+      "Bash(brew install:*)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
